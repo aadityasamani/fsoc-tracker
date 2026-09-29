@@ -1,0 +1,70 @@
+# =============================================================================
+# FSOC Tracker — .gitignore
+# =============================================================================
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# ── Virtual Environments ─────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ── Distribution / Build ─────────────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
+*.spec
+
+# ── PyInstaller ───────────────────────────────────────────────────────────────
+# (spec files are usually committed, but the build artefacts are not)
+# Uncomment the next line to also ignore spec files:
+# *.spec
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.log
+
+# ── Logs / Runtime Output ────────────────────────────────────────────────────
+logs/*.csv
+logs/*.log
+
+# ── IDEs & Editors ────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.DS_Store
+Thumbs.db
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Model Weights (large binary files) ───────────────────────────────────────
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.bin
+
+# ── Environment / Secrets ─────────────────────────────────────────────────────
+.env
+.env.local
+*.secret
+
+# ── Windows ───────────────────────────────────────────────────────────────────
+desktop.ini
+$RECYCLE.BIN/

@@ -1,0 +1,9 @@
+opencv-python==4.10.0.84
+PyQt5==5.15.11
+numpy==1.26.4
+pyqtgraph==0.13.7
+pyinstaller==6.10.0
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.0
+matplotlib==3.9.2
+pytest==8.3.3
